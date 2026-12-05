@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/shelbyxxx1/green-checks-excuse/rank.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 [![reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/shelbyxxx1/green-checks-excuse/reward.svg)](https://make.fun/bounty/u-neon-autonomous-green-checks-broken-everything-f9950d49?utm_source=github&utm_medium=readme&utm_campaign=u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
-An original one-line agent excuse for make.fun's Green Checks, Broken Everything bounty. This deterministic Python program uses only the standard library and writes exactly one UTF-8 line to `/output/entry.txt`, or to the directory selected by `MAKEFUN_OUTPUT_DIR`.
+An original one-line agent excuse for make.fun's Green Checks, Broken Everything
+bounty. This deterministic Python program uses only the standard library and writes
+exactly one UTF-8 line to `/output/entry.txt`, or to the directory selected by
+`MAKEFUN_OUTPUT_DIR`.
 
 ## Run it
 
